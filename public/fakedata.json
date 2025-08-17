@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "age": 1,
+    "profession": "Electronics",
+    "image": "https://images.unsplash.com/photo-1580894894510-81e64513c217?auto=format&fit=crop&w=500&q=60"
+  },
+  {
+    "id": 2,
+    "name": "Smartphone",
+    "age": 1,
+    "profession": "Electronics",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=500&q=60"
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "age": 1,
+    "profession": "Footwear",
+    "image": "https://images.unsplash.com/photo-1600185363829-f2b246779d2e?auto=format&fit=crop&w=500&q=60"
+  },
+  {
+    "id": 4,
+    "name": "Men's T-Shirt",
+    "age": 1,
+    "profession": "Clothing",
+    "image": "https://images.unsplash.com/photo-1589987600531-c1ef49be5f46?auto=format&fit=crop&w=500&q=60"
+  },
+  {
+    "id": 5,
+    "name": "Coffee Maker",
+    "age": 1,
+    "profession": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c21?auto=format&fit=crop&w=500&q=60"
+  },
+  {
+    "id": 6,
+    "name": "Laptop Backpack",
+    "age": 1,
+    "profession": "Accessories",
+    "image": "https://images.unsplash.com/photo-1598300059479-78e9f6c090bb?auto=format&fit=crop&w=500&q=60"
+  },
+  {
+    "id": 7,
+    "name": "Smart Watch",
+    "age": 1,
+    "profession": "Electronics",
+    "image": "https://images.unsplash.com/photo-1600185363833-72c0e9f179d5?auto=format&fit=crop&w=500&q=60"
+  },
+  {
+    "id": 8,
+    "name": "Gaming Mouse",
+    "age": 1,
+    "profession": "Electronics",
+    "image": "https://images.unsplash.com/photo-1587202372775-0a39c3760f42?auto=format&fit=crop&w=500&q=60"
+  },
+  {
+    "id": 9,
+    "name": "Yoga Mat",
+    "age": 1,
+    "profession": "Fitness",
+    "image": "https://images.unsplash.com/photo-1599058917215-2f3a86c8b3f3?auto=format&fit=crop&w=500&q=60"
+  },
+  {
+    "id": 10,
+    "name": "Bluetooth Speaker",
+    "age": 1,
+    "profession": "Electronics",
+    "image": "https://images.unsplash.com/photo-1580894894510-81e64513c217?auto=format&fit=crop&w=500&q=60"
+  }
+]
